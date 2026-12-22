@@ -1,8 +1,9 @@
 'use strict';
 
+const globals = require('globals');
+
 module.exports = {
-  'env': {
-    'mocha': true,
-    'es2020': true,
+  languageOptions: {
+    globals: globals.mocha
   }
 };

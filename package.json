@@ -1,6 +1,6 @@
 {
   "name": "@unicoda/eslint-config",
-  "version": "0.10.0",
+  "version": "1.0.0",
   "description": "Unicoda JavaScript Convention",
   "keywords": [
     "style guide",
@@ -17,11 +17,26 @@
     "url": "https://www.unicoda.com"
   },
   "license": "MIT",
+  "files": [
+    "configurations/",
+    "index.js",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
   "devDependencies": {
-    "@unicoda/eslint-config": "git+https://github.com/vvision/eslint-config#master",
-    "eslint": "^9.39.1"
+    "eslint": "10.17.0"
   },
   "peerDependencies": {
-    "eslint": ">= 7"
+    "eslint": "^10.0.0"
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "globals": "^17.15.1"
   }
 }
